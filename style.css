@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: white;
+}
+
+.counter {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.counter button {
+    width: 40px;
+    height: 36px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#value {
+    min-width: 40px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+    color: black;
+}
+
+#box {
+    width: 500px;
+    height: 500px;
+    border: 2px solid #000;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+#coords {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 4px 6px;
+    font-weight: bold;
+}
+
+#color {
+    padding: 8px;
+    font-size: 16px;
+}
+  
